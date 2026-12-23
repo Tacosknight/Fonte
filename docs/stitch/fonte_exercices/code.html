@@ -1,0 +1,301 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonte — Exercices</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF5A1F',
+        'on-primary': '#0E1012',
+        'surface': '#0E1012',
+        'on-surface': '#F4F5F7',
+        'on-surface-variant': '#949BA6',
+        'surface-container': '#181B20',
+        'surface-container-high': '#1F2329',
+        'outline': '#3A404D',
+        'outline-variant': '#272B33',
+        'success': '#22C55E',
+        'on-success': '#0E1012',
+        'gold-pr': '#EAB308',
+        'on-gold-pr': '#0E1012',
+        'error': '#FF5449',
+        'on-error': '#0E1012',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'section': '24px',
+        'page': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'view-switch': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div class="flex flex-col gap-lg px-page pt-lg pb-section">
+      <!-- 1. Top Header -->
+      <header class="flex items-center justify-between gap-sm">
+        <h1 class="font-headline text-display-lg-mobile text-on-surface tracking-tight">
+          <span data-design-text-token="display-lg-mobile">Exercices</span>
+        </h1>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-10 px-lg py-xs rounded-full bg-primary text-on-primary font-label font-semibold transition-colors duration-press ease-press hover:opacity-90 active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">+ Créer</span>
+        </button>
+      </header>
+
+      <!-- 2. Instant Search Bar -->
+      <div class="relative flex items-center">
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-md pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" aria-label="Rechercher un exercice parmi 124 exercices locaux" placeholder="Rechercher un exercice (124 locaux)..." class="w-full min-h-12 pl-10 pr-md py-sm rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-primary focus:ring-0">
+      </div>
+
+      <!-- 3. Two Horizontal Scrollable Filter Strips -->
+      <div class="flex flex-col gap-sm">
+        <!-- Muscle Groups -->
+        <div role="region" aria-label="Filtrer par groupe musculaire" class="flex items-center gap-xs overflow-x-auto no-scrollbar">
+          <button type="button" aria-pressed="true" class="inline-flex items-center justify-center min-h-9 px-md py-xs rounded-full bg-primary text-on-primary font-label font-semibold whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Tous</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-9 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Pectoraux</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-9 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Dos</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-9 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Jambes</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-9 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Épaules</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-9 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Bras</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-9 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Abdos</span>
+          </button>
+        </div>
+
+        <!-- Equipment -->
+        <div role="region" aria-label="Filtrer par équipement" class="flex items-center gap-xs overflow-x-auto no-scrollbar">
+          <button type="button" aria-pressed="true" class="inline-flex items-center justify-center min-h-8 px-md py-xs rounded-DEFAULT bg-surface-container-high border border-outline text-on-surface font-label font-semibold whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Tout matériel</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-8 px-md py-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Barre</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-8 px-md py-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Haltères</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-8 px-md py-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Machine</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-8 px-md py-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface whitespace-nowrap shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Poids du corps</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 4. Vertical List of Exercises -->
+      <main aria-label="Liste des exercices">
+        <div class="bg-surface-container border border-outline-variant rounded-md divide-y divide-outline-variant overflow-hidden">
+          <!-- Exercise 1 -->
+          <a href="#bench" class="flex items-center justify-between gap-md p-lg hover:bg-surface-container-high transition-colors duration-press ease-press">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="w-10 h-10 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 9c2-2 5-2 7 0 2-2 5-2 7 0v4c0 2-3 4-7 4s-7-2-7-4V9z"></path>
+                  <path d="M12 9v8"></path>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-xs min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Développé couché barre</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Barre · Pectoraux</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums whitespace-nowrap shrink-0">1RM : 104 kg</span>
+          </a>
+
+          <!-- Exercise 2 -->
+          <a href="#squat" class="flex items-center justify-between gap-md p-lg hover:bg-surface-container-high transition-colors duration-press ease-press">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="w-10 h-10 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 4h8l1 8-2 8h-2l-1-7-1 7H9l-2-8 1-8z"></path>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-xs min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Squat arrière barre</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Barre · Jambes</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums whitespace-nowrap shrink-0">1RM : 142 kg</span>
+          </a>
+
+          <!-- Exercise 3 -->
+          <a href="#pullups" class="flex items-center justify-between gap-md p-lg hover:bg-surface-container-high transition-colors duration-press ease-press">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="w-10 h-10 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 6l6 3 6-3v7l-6 6-6-6V6z"></path>
+                  <path d="M12 9v10"></path>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-xs min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tractions pronation</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Poids du corps · Dos</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums whitespace-nowrap shrink-0">1RM : +25 kg</span>
+          </a>
+
+          <!-- Exercise 4 -->
+          <a href="#row" class="flex items-center justify-between gap-md p-lg hover:bg-surface-container-high transition-colors duration-press ease-press">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="w-10 h-10 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 6l6 3 6-3v7l-6 6-6-6V6z"></path>
+                  <path d="M12 9v10"></path>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-xs min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Rowing haltère unilatéral</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Haltères · Dos</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums whitespace-nowrap shrink-0">1RM : 42 kg</span>
+          </a>
+
+          <!-- Exercise 5 (Custom with "Perso" badge) -->
+          <a href="#custom-belt-squat" class="flex items-center justify-between gap-md p-lg hover:bg-surface-container-high transition-colors duration-press ease-press">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="w-10 h-10 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 4h8l1 8-2 8h-2l-1-7-1 7H9l-2-8 1-8z"></path>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-xs min-w-0">
+                <div class="flex items-center gap-xs flex-wrap">
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Belt Squat poulie</h2>
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-sm py-xs rounded-full bg-surface-container-high border border-outline text-on-surface-variant shrink-0">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Perso</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Machine · Jambes</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums whitespace-nowrap shrink-0">1RM : 115 kg</span>
+          </a>
+
+          <!-- Exercise 6 -->
+          <a href="#ohp" class="flex items-center justify-between gap-md p-lg hover:bg-surface-container-high transition-colors duration-press ease-press">
+            <div class="flex items-center gap-md min-w-0">
+              <span class="w-10 h-10 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 13c0-3 3-5 7-5s7 2 7 5"></path>
+                  <path d="M7 13v5M17 13v5"></path>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-xs min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Développé militaire barre</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Barre · Épaules</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums whitespace-nowrap shrink-0">1RM : 68 kg</span>
+          </a>
+        </div>
+      </main>
+    </div>
+
+    <!-- 5. Bottom Navigation Bar -->
+    <nav aria-label="Navigation principale" class="sticky bottom-0 z-20 bg-surface-container border-t border-outline-variant">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+        <div role="tablist" aria-label="Navigation principale" class="grid grid-cols-4 py-sm">
+          <button role="tab" id="tab-seances" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fitness_center</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Séances</span>
+          </button>
+          <button role="tab" id="tab-exercices" aria-selected="true" tabindex="0" class="flex flex-col items-center justify-center gap-xs py-xs text-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">format_list_bulleted</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Exercices</span>
+          </button>
+          <button role="tab" id="tab-progres" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">monitoring</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Progrès</span>
+          </button>
+          <button role="tab" id="tab-profil" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Profil</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

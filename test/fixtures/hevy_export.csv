@@ -1,0 +1,9 @@
+title,start_time,end_time,description,exercise_title,superset_id,exercise_notes,set_index,set_type,weight_kg,reps,distance_km,duration_seconds,rpe
+"Pull B — Dos & Bras","18 Dec 2026, 18:00","18 Dec 2026, 18:55","Focus tempo contrôlé","Seated Cable Row","","",0,warmup,40,12,,,
+"Pull B — Dos & Bras","18 Dec 2026, 18:00","18 Dec 2026, 18:55","Focus tempo contrôlé","Seated Cable Row","","",1,normal,70,10,,,8
+"Pull B — Dos & Bras","18 Dec 2026, 18:00","18 Dec 2026, 18:55","Focus tempo contrôlé","Seated Cable Row","","",2,normal,70,10,,,8.5
+"Pull B — Dos & Bras","18 Dec 2026, 18:00","18 Dec 2026, 18:55","Focus tempo contrôlé","EZ Bar Biceps Curl","1","",0,normal,35,10,,,8
+"Pull B — Dos & Bras","18 Dec 2026, 18:00","18 Dec 2026, 18:55","Focus tempo contrôlé","Rear Delt Fly (Dumbbell)","1","",0,normal,12,15,,,8.5
+"Legs — Hypertrophie","20 Dec 2026, 10:00","20 Dec 2026, 11:00","","Bench Press (Barbell)","","",0,normal,87.5,8,,,9
+"Legs — Hypertrophie","20 Dec 2026, 10:00","20 Dec 2026, 11:00","","Pendulum Squat Machine","","Machine salle locale",0,normal,100,10,,,8.5
+"Legs — Hypertrophie","20 Dec 2026, 10:00","20 Dec 2026, 11:00","","Pendulum Squat Machine","","Machine salle locale",1,dropset,70,12,,,9.5

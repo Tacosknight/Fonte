@@ -1,0 +1,305 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonte — Progrès</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF5A1F',
+        'on-primary': '#0E1012',
+        'surface': '#0E1012',
+        'on-surface': '#F4F5F7',
+        'on-surface-variant': '#949BA6',
+        'surface-container': '#181B20',
+        'surface-container-high': '#1F2329',
+        'outline': '#3A404D',
+        'outline-variant': '#272B33',
+        'success': '#22C55E',
+        'on-success': '#0E1012',
+        'gold-pr': '#EAB308',
+        'on-gold-pr': '#0E1012',
+        'error': '#FF5449',
+        'on-error': '#0E1012',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'section': '24px',
+        'page': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'view-switch': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div class="flex flex-col gap-lg px-page pt-lg pb-section">
+      <!-- 1. Top Header with Segmented Control -->
+      <header class="flex items-center justify-between gap-sm">
+        <h1 class="font-headline text-display-lg-mobile text-on-surface tracking-tight">
+          <span data-design-text-token="display-lg-mobile">Progrès</span>
+        </h1>
+
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" role="tablist" aria-label="Catégorie d&#39;analyse" class="inline-flex items-center gap-xs p-xs rounded-md bg-surface-container border border-outline-variant shrink-0">
+          <button role="tab" aria-selected="true" tabindex="0" class="px-sm py-xs rounded-DEFAULT bg-surface-container-high text-primary font-label font-semibold transition-colors duration-press ease-press">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Force</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="px-sm py-xs rounded-DEFAULT text-on-surface-variant hover:text-on-surface font-label font-semibold transition-colors duration-press ease-press">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Muscles</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="px-sm py-xs rounded-DEFAULT text-on-surface-variant hover:text-on-surface font-label font-semibold transition-colors duration-press ease-press">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Corps</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex flex-col gap-lg">
+        <!-- 2. Exercise Selector & Time-Range Pills -->
+        <section aria-label="Filtres de progression" class="flex flex-col gap-sm">
+          <div class="flex items-center justify-between gap-sm">
+            <button type="button" class="inline-flex items-center justify-between gap-xs min-h-10 px-md py-xs rounded-full bg-surface-container border border-outline text-on-surface font-label font-semibold hover:bg-surface-container-high transition-colors duration-press ease-press">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Squat arrière barre</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">arrow_drop_down</span>
+            </button>
+
+            <div class="flex items-center gap-xs shrink-0" role="group" aria-label="Période">
+              <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-8 px-sm py-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">1M</span>
+              </button>
+              <button type="button" aria-pressed="true" class="inline-flex items-center justify-center min-h-8 px-sm py-xs rounded-DEFAULT bg-primary text-on-primary">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-bold">3M</span>
+              </button>
+              <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-8 px-sm py-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">1A</span>
+              </button>
+              <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-8 px-sm py-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Tout</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Primary Line Chart Card -->
+        <section aria-label="Courbe de 1RM estimé">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <header class="flex items-start justify-between gap-sm">
+              <div class="flex flex-col gap-xs">
+                <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">1RM estimé (Epley)</h2>
+              </div>
+              <div class="flex items-center gap-sm shrink-0">
+                <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-on-surface tabular-nums">132,5 kg</span>
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center px-sm py-xs rounded-full bg-success/15 text-success">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-bold tabular-nums">+11,5 %</span>
+                </span>
+              </div>
+            </header>
+
+            <!-- Minimalist Signal-Orange Line Chart -->
+            <div class="w-full pt-xs">
+              <svg viewBox="0 0 326 144" class="w-full h-auto" role="img" aria-label="Évolution du 1RM estimé sur 3 mois de 119 kg à 132,5 kg">
+                <!-- Horizontal Gridlines & Monospace Y-Axis -->
+                <line x1="36" y1="16" x2="318" y2="16" stroke="#272B33" stroke-width="1"></line>
+                <text x="0" y="20" fill="#949BA6" font-family="JetBrains Mono, monospace" font-size="10">135</text>
+
+                <line x1="36" y1="52" x2="318" y2="52" stroke="#272B33" stroke-width="1"></line>
+                <text x="0" y="56" fill="#949BA6" font-family="JetBrains Mono, monospace" font-size="10">130</text>
+
+                <line x1="36" y1="88" x2="318" y2="88" stroke="#272B33" stroke-width="1"></line>
+                <text x="0" y="92" fill="#949BA6" font-family="JetBrains Mono, monospace" font-size="10">125</text>
+
+                <line x1="36" y1="124" x2="318" y2="124" stroke="#272B33" stroke-width="1"></line>
+                <text x="0" y="128" fill="#949BA6" font-family="JetBrains Mono, monospace" font-size="10">120</text>
+
+                <!-- Line Path -->
+                <polyline fill="none" stroke="#FF5A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="44,128 96,112 148,96 200,76 252,58 310,34"></polyline>
+
+                <!-- Data Points -->
+                <circle cx="44" cy="128" r="4" fill="#FF5A1F" stroke="#0E1012" stroke-width="2"></circle>
+                <circle cx="96" cy="112" r="4" fill="#FF5A1F" stroke="#0E1012" stroke-width="2"></circle>
+                <circle cx="148" cy="96" r="4" fill="#FF5A1F" stroke="#0E1012" stroke-width="2"></circle>
+                <circle cx="200" cy="76" r="4" fill="#FF5A1F" stroke="#0E1012" stroke-width="2"></circle>
+                <circle cx="252" cy="58" r="4" fill="#FF5A1F" stroke="#0E1012" stroke-width="2"></circle>
+                <circle cx="310" cy="34" r="5" fill="#FF5A1F" stroke="#F4F5F7" stroke-width="2"></circle>
+              </svg>
+            </div>
+          </article>
+        </section>
+
+        <!-- 4. Weekly Muscle Volume Card -->
+        <section aria-labelledby="volume-heading">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <h2 id="volume-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+              Séries effectives (7 derniers jours)
+            </h2>
+
+            <div class="flex flex-col gap-md">
+              <!-- Dos -->
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Dos</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">14 séries</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+                  <div class="h-full w-5/6 rounded-full bg-success"></div>
+                </div>
+              </div>
+
+              <!-- Pectoraux -->
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Pectoraux</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">12 séries</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+                  <div class="h-full w-3/4 rounded-full bg-success"></div>
+                </div>
+              </div>
+
+              <!-- Quadriceps -->
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Quadriceps</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">10 séries</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+                  <div class="h-full w-3/5 rounded-full bg-primary"></div>
+                </div>
+              </div>
+
+              <!-- Épaules -->
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Épaules</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">8 séries</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+                  <div class="h-full w-1/2 rounded-full bg-on-surface-variant"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- 5. Recent Personal Records Card -->
+        <section aria-labelledby="pr-heading">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <h2 id="pr-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+              Records récents
+            </h2>
+
+            <div class="flex flex-col divide-y divide-outline-variant">
+              <div class="py-sm first:pt-0 last:pb-0 flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="material-symbols-outlined text-[20px] text-gold-pr shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emoji_events</span>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Développé couché · 82,5 kg × 8</p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant whitespace-nowrap shrink-0">Il y a 2 jours</span>
+              </div>
+
+              <div class="py-sm first:pt-0 last:pb-0 flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="material-symbols-outlined text-[20px] text-gold-pr shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emoji_events</span>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Squat arrière · 120 kg × 5</p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant whitespace-nowrap shrink-0">Il y a 5 jours</span>
+              </div>
+
+              <div class="py-sm first:pt-0 last:pb-0 flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="material-symbols-outlined text-[20px] text-gold-pr shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emoji_events</span>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Tractions · +20 kg × 6</p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant whitespace-nowrap shrink-0">Il y a 9 jours</span>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <!-- 6. Bottom Navigation Bar -->
+    <nav aria-label="Navigation principale" class="sticky bottom-0 z-20 bg-surface-container border-t border-outline-variant">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+        <div role="tablist" aria-label="Navigation principale" class="grid grid-cols-4 py-sm">
+          <button role="tab" id="tab-seances" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fitness_center</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Séances</span>
+          </button>
+          <button role="tab" id="tab-exercices" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">format_list_bulleted</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Exercices</span>
+          </button>
+          <button role="tab" id="tab-progres" aria-selected="true" tabindex="0" class="flex flex-col items-center justify-center gap-xs py-xs text-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">monitoring</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Progrès</span>
+          </button>
+          <button role="tab" id="tab-profil" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Profil</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

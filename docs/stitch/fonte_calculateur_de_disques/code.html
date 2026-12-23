@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonte — Calculateur de disques</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF5A1F',
+        'on-primary': '#0E1012',
+        'surface': '#0E1012',
+        'on-surface': '#F4F5F7',
+        'on-surface-variant': '#949BA6',
+        'surface-container': '#181B20',
+        'surface-container-high': '#1F2329',
+        'outline': '#3A404D',
+        'outline-variant': '#272B33',
+        'success': '#22C55E',
+        'on-success': '#0E1012',
+        'gold-pr': '#EAB308',
+        'on-gold-pr': '#0E1012',
+        'error': '#FF5449',
+        'on-error': '#0E1012',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'section': '24px',
+        'page': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'view-switch': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div class="flex flex-col gap-section px-page pt-md pb-section">
+      <!-- 1. Sheet Header with Drag Handle & Weight Stepper -->
+      <header class="flex flex-col gap-lg">
+        <div class="w-10 h-1 rounded-full bg-outline mx-auto" aria-hidden="true"></div>
+
+        <div class="flex items-center justify-between gap-sm">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Calculateur de disques</h1>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Fermer le calculateur" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Target Weight Stepper -->
+        <div class="flex items-center justify-between gap-md bg-surface-container border border-outline-variant rounded-md p-md">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Diminuer la charge de 2,5 kg" class="inline-flex items-center justify-center w-12 h-12 rounded-DEFAULT bg-surface-container-high border border-outline text-on-surface hover:border-primary transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">remove</span>
+          </button>
+
+          <div class="flex flex-col items-center">
+            <span data-design-text-token="display-lg-mobile" class="font-mono text-display-lg-mobile text-on-surface tabular-nums">87,5 kg</span>
+          </div>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Augmenter la charge de 2,5 kg" class="inline-flex items-center justify-center w-12 h-12 rounded-DEFAULT bg-surface-container-high border border-outline text-on-surface hover:border-primary transition-colors duration-press ease-press">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex flex-col gap-section">
+        <!-- 2. Visual Barbell Diagram Card -->
+        <section aria-label="Schéma de chargement de la barre">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <!-- Horizontal Technical Barbell Sleeve Illustration -->
+            <div class="w-full bg-surface rounded-DEFAULT border border-outline-variant p-md flex items-center justify-center">
+              <svg viewBox="0 0 320 120" class="w-full h-auto" role="img" aria-label="Manchon de barre olympique chargé avec disques de 20 kg, 10 kg, 2,5 kg et 1,25 kg par côté">
+                <!-- Barbell Shaft (left) -->
+                <rect x="8" y="54" width="66" height="12" rx="2" fill="#3A404D"></rect>
+                <!-- Knurling tick marks -->
+                <line x1="18" y1="54" x2="18" y2="66" stroke="#272B33" stroke-width="1.5"></line>
+                <line x1="24" y1="54" x2="24" y2="66" stroke="#272B33" stroke-width="1.5"></line>
+                <line x1="30" y1="54" x2="30" y2="66" stroke="#272B33" stroke-width="1.5"></line>
+                <line x1="36" y1="54" x2="36" y2="66" stroke="#272B33" stroke-width="1.5"></line>
+                <!-- Inner Collar -->
+                <rect x="74" y="42" width="12" height="36" rx="2" fill="#949BA6" stroke="#0E1012" stroke-width="1.5"></rect>
+                <!-- Sleeve (underneath plates & extending right) -->
+                <rect x="86" y="50" width="218" height="20" rx="3" fill="#272B33"></rect>
+                <!-- 20 kg plate (blue/slate) -->
+                <rect x="88" y="10" width="26" height="100" rx="3" fill="#3B82F6" stroke="#0E1012" stroke-width="2"></rect>
+                <text x="101" y="64" text-anchor="middle" fill="#0E1012" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">20</text>
+                <!-- 10 kg plate (green) -->
+                <rect x="116" y="20" width="22" height="80" rx="3" fill="#22C55E" stroke="#0E1012" stroke-width="2"></rect>
+                <text x="127" y="64" text-anchor="middle" fill="#0E1012" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">10</text>
+                <!-- 2,5 kg plate (terracotta/red) -->
+                <rect x="140" y="34" width="16" height="52" rx="2" fill="#FF5A1F" stroke="#0E1012" stroke-width="2"></rect>
+                <text x="148" y="63" text-anchor="middle" fill="#0E1012" font-family="JetBrains Mono, monospace" font-size="8" font-weight="700">2,5</text>
+                <!-- 1,25 kg plate (titanium) -->
+                <rect x="158" y="40" width="14" height="40" rx="2" fill="#949BA6" stroke="#0E1012" stroke-width="2"></rect>
+                <text x="165" y="63" text-anchor="middle" fill="#0E1012" font-family="JetBrains Mono, monospace" font-size="7" font-weight="700">1,25</text>
+                <!-- Spring Collar / Lock -->
+                <rect x="174" y="45" width="8" height="30" rx="1.5" fill="#F4F5F7" stroke="#0E1012" stroke-width="1.5"></rect>
+                <!-- Sleeve End Cap -->
+                <rect x="298" y="50" width="8" height="20" rx="2" fill="#3A404D"></rect>
+              </svg>
+            </div>
+
+            <!-- Monospace Readout -->
+            <div class="flex flex-col gap-xs">
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">
+                Par côté : 1×20 kg · 1×10 kg · 1×2,5 kg · 1×1,25 kg
+              </p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">
+                Barre : 20 kg
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <!-- 3. Barbell Weight Quick-Selector Chips -->
+        <section aria-label="Poids de la barre" class="flex flex-wrap gap-sm">
+          <button type="button" aria-pressed="true" class="inline-flex items-center justify-center min-h-10 px-md py-xs rounded-full bg-primary text-on-primary font-label font-semibold transition-colors duration-press ease-press">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Olympique 20 kg</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-10 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors duration-press ease-press">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Femme 15 kg</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-10 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors duration-press ease-press">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Barre EZ 10 kg</span>
+          </button>
+          <button type="button" aria-pressed="false" class="inline-flex items-center justify-center min-h-10 px-md py-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors duration-press ease-press">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Personnalisée</span>
+          </button>
+        </section>
+
+        <!-- 4. Warmup Generator Section -->
+        <section aria-labelledby="warmup-heading" class="flex flex-col gap-md">
+          <h2 id="warmup-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+            Série d&#39;échauffement suggérée
+          </h2>
+
+          <div class="bg-surface-container border border-outline-variant rounded-md divide-y divide-outline-variant">
+            <div class="px-lg py-md flex items-center justify-between gap-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">50 % · 45 kg × 10 reps</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </div>
+            <div class="px-lg py-md flex items-center justify-between gap-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">70 % · 62,5 kg × 5 reps</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </div>
+            <div class="px-lg py-md flex items-center justify-between gap-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">85 % · 75 kg × 2 reps</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- 5. Bottom Quick Unit Converter Strip -->
+    <footer class="sticky bottom-0 z-20 bg-surface border-t border-outline-variant px-page py-md flex flex-col gap-sm">
+      <div class="flex items-center justify-between gap-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Conversion rapide</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">87,5 kg = 192,9 lb</span>
+      </div>
+
+      <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center min-h-12 px-lg py-sm rounded-md bg-surface-container border border-outline text-on-surface font-label font-semibold transition-colors duration-press ease-press hover:bg-surface-container-high active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Configurer mes disques disponibles</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

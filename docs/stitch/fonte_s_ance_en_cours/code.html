@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonte — Séance en cours</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF5A1F',
+        'on-primary': '#0E1012',
+        'surface': '#0E1012',
+        'on-surface': '#F4F5F7',
+        'on-surface-variant': '#949BA6',
+        'surface-container': '#181B20',
+        'surface-container-high': '#1F2329',
+        'outline': '#3A404D',
+        'outline-variant': '#272B33',
+        'success': '#22C55E',
+        'on-success': '#0E1012',
+        'gold-pr': '#EAB308',
+        'on-gold-pr': '#0E1012',
+        'error': '#FF5449',
+        'on-error': '#0E1012',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'section': '24px',
+        'page': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'view-switch': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Sticky Dark Top Bar -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page py-md flex items-center justify-between gap-sm">
+      <div class="flex items-center gap-sm min-w-0">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Réduire la séance" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press shrink-0">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">expand_more</span>
+        </button>
+        <div class="flex flex-col min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Push A — Force</h1>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">00:34:18</p>
+        </div>
+      </div>
+
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-10 px-lg py-xs rounded-full bg-primary text-on-primary font-label font-semibold transition-colors duration-press ease-press hover:opacity-90 active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
+        <span data-design-text-token="label-md" class="font-label text-label-md">Terminer</span>
+      </button>
+    </header>
+
+    <!-- 2. Live Rest Timer Banner -->
+    <section aria-label="Minuteur de repos" class="bg-surface-container border-b border-outline-variant px-page py-sm flex flex-col gap-sm">
+      <div class="flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-xs">
+          <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">timer</span>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">Repos · 01:14</p>
+        </div>
+
+        <div class="flex items-center gap-xs">
+          <button type="button" class="inline-flex items-center justify-center min-h-8 px-sm py-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-mono transition-colors duration-press ease-press hover:border-outline">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">-15s</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center min-h-8 px-sm py-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-mono transition-colors duration-press ease-press hover:border-outline">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">+15s</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center min-h-8 px-md py-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant hover:text-on-surface transition-colors duration-press ease-press">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Passer</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden" role="progressbar" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100" aria-label="Progression du repos">
+        <div class="h-full w-3/5 bg-primary rounded-full"></div>
+      </div>
+    </section>
+
+    <!-- Main Workout Cards -->
+    <main class="flex-1 flex flex-col gap-lg px-page py-lg">
+      <!-- 3. Exercise Card #1 -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+        <!-- Card Header -->
+        <header class="flex items-start justify-between gap-sm">
+          <div class="flex flex-col gap-xs min-w-0">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Développé couché barre</h2>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Note : Pause 1s sur la poitrine</p>
+          </div>
+          <div class="flex items-center gap-xs shrink-0">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Calculateur de disques" class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant hover:text-primary hover:border-outline transition-colors duration-press ease-press">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fitness_center</span>
+            </button>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Options de l&#39;exercice" class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors duration-press ease-press">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Set Logging Grid -->
+        <div class="flex flex-col gap-xs">
+          <!-- Column Headers -->
+          <div class="grid grid-cols-12 gap-xs items-center px-xs pb-xs border-b border-outline-variant">
+            <span data-design-text-token="label-sm" class="col-span-2 font-label text-label-sm text-on-surface-variant text-center">Série</span>
+            <span data-design-text-token="label-sm" class="col-span-3 font-label text-label-sm text-on-surface-variant text-center">Précédent</span>
+            <span data-design-text-token="label-sm" class="col-span-3 font-label text-label-sm text-on-surface-variant text-center">Kg</span>
+            <span data-design-text-token="label-sm" class="col-span-2 font-label text-label-sm text-on-surface-variant text-center">Reps</span>
+            <span data-design-text-token="label-sm" class="col-span-2 font-label text-label-sm text-on-surface-variant text-center">OK</span>
+          </div>
+
+          <!-- Row 1: Warmup "E" completed -->
+          <div class="grid grid-cols-12 gap-xs items-center py-xs px-xs rounded-DEFAULT bg-success/10">
+            <div class="col-span-2 flex justify-center">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface-variant">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-semibold">E</span>
+              </span>
+            </div>
+            <div class="col-span-3 text-center">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">60 × 10</span>
+            </div>
+            <div class="col-span-3">
+              <input type="text" inputmode="decimal" value="60" aria-label="Charge série échauffement en kg" class="w-full h-10 px-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2">
+              <input type="text" inputmode="numeric" value="10" aria-label="Répétitions série échauffement" class="w-full h-10 px-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2 flex justify-center">
+              <button type="button" aria-label="Série échauffement validée" aria-pressed="true" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-success text-on-success transition-colors duration-press ease-press">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Row 2: Set 1 completed + PR badge -->
+          <div class="grid grid-cols-12 gap-xs items-center py-xs px-xs rounded-DEFAULT bg-success/10">
+            <div class="col-span-2 flex justify-center">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">1</span>
+            </div>
+            <div class="col-span-3 text-center">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">80 × 8</span>
+            </div>
+            <div class="col-span-3 flex items-center gap-xs">
+              <input type="text" inputmode="decimal" value="82,5" aria-label="Charge série 1 en kg" class="w-full h-10 px-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-xs py-xs rounded-full bg-gold-pr text-on-gold-pr shrink-0">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm font-bold">PR</span>
+              </span>
+            </div>
+            <div class="col-span-2">
+              <input type="text" inputmode="numeric" value="8" aria-label="Répétitions série 1" class="w-full h-10 px-xs rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2 flex justify-center">
+              <button type="button" aria-label="Série 1 validée" aria-pressed="true" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-success text-on-success transition-colors duration-press ease-press">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Row 3: Set 2 active row -->
+          <div class="grid grid-cols-12 gap-xs items-center py-xs px-xs rounded-DEFAULT bg-surface-container-high border border-outline">
+            <div class="col-span-2 flex justify-center">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary font-bold tabular-nums">2</span>
+            </div>
+            <div class="col-span-3 text-center">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">80 × 8</span>
+            </div>
+            <div class="col-span-3">
+              <input type="text" inputmode="decimal" value="82,5" aria-label="Charge série 2 en kg" class="w-full h-10 px-xs rounded-DEFAULT bg-surface border border-outline text-on-surface font-mono text-mono-md font-bold text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2">
+              <input type="text" inputmode="numeric" value="8" aria-label="Répétitions série 2" class="w-full h-10 px-xs rounded-DEFAULT bg-surface border border-outline text-on-surface font-mono text-mono-md font-bold text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2 flex justify-center">
+              <button type="button" aria-label="Valider la série 2" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface border border-outline text-on-surface hover:border-success hover:text-success transition-colors duration-press ease-press">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Row 4: Set 3 pending -->
+          <div class="grid grid-cols-12 gap-xs items-center py-xs px-xs rounded-DEFAULT">
+            <div class="col-span-2 flex justify-center">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">3</span>
+            </div>
+            <div class="col-span-3 text-center">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">80 × 7</span>
+            </div>
+            <div class="col-span-3">
+              <input type="text" inputmode="decimal" value="82,5" aria-label="Charge série 3 en kg" class="w-full h-10 px-xs rounded-DEFAULT bg-surface border border-outline-variant text-on-surface-variant font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2">
+              <input type="text" inputmode="numeric" value="8" aria-label="Répétitions série 3" class="w-full h-10 px-xs rounded-DEFAULT bg-surface border border-outline-variant text-on-surface-variant font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2 flex justify-center">
+              <button type="button" aria-label="Valider la série 3" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface border border-outline-variant text-on-surface-variant hover:border-success hover:text-success transition-colors duration-press ease-press">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add Set Button -->
+        <footer>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center min-h-10 px-lg py-xs rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface font-label font-semibold transition-colors duration-press ease-press hover:border-outline">
+            <span data-design-text-token="label-md" class="font-label text-label-md">+ Ajouter une série</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- 4. Peek of Exercise Card #2 -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+        <header class="flex items-start justify-between gap-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Développé incliné haltères</h2>
+          <div class="flex items-center gap-xs shrink-0">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Options de l&#39;exercice" class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-surface-container-high border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors duration-press ease-press">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span>
+            </button>
+          </div>
+        </header>
+
+        <div class="flex flex-col gap-xs">
+          <div class="grid grid-cols-12 gap-xs items-center px-xs pb-xs border-b border-outline-variant">
+            <span data-design-text-token="label-sm" class="col-span-2 font-label text-label-sm text-on-surface-variant text-center">Série</span>
+            <span data-design-text-token="label-sm" class="col-span-3 font-label text-label-sm text-on-surface-variant text-center">Précédent</span>
+            <span data-design-text-token="label-sm" class="col-span-3 font-label text-label-sm text-on-surface-variant text-center">Kg</span>
+            <span data-design-text-token="label-sm" class="col-span-2 font-label text-label-sm text-on-surface-variant text-center">Reps</span>
+            <span data-design-text-token="label-sm" class="col-span-2 font-label text-label-sm text-on-surface-variant text-center">OK</span>
+          </div>
+
+          <div class="grid grid-cols-12 gap-xs items-center py-xs px-xs rounded-DEFAULT">
+            <div class="col-span-2 flex justify-center">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">1</span>
+            </div>
+            <div class="col-span-3 text-center">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">26 × 10</span>
+            </div>
+            <div class="col-span-3">
+              <input type="text" inputmode="decimal" value="26" aria-label="Charge série 1 en kg" class="w-full h-10 px-xs rounded-DEFAULT bg-surface border border-outline-variant text-on-surface-variant font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2">
+              <input type="text" inputmode="numeric" value="10" aria-label="Répétitions série 1" class="w-full h-10 px-xs rounded-DEFAULT bg-surface border border-outline-variant text-on-surface-variant font-mono text-mono-md text-center tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="col-span-2 flex justify-center">
+              <button type="button" aria-label="Valider la série 1" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface border border-outline-variant text-on-surface-variant hover:border-success hover:text-success transition-colors duration-press ease-press">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- 5. Bottom Utility Bar -->
+    <footer class="sticky bottom-0 z-20 bg-surface border-t border-outline-variant px-page py-md">
+      <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center min-h-12 px-lg py-sm rounded-md bg-surface-container border border-outline text-on-surface font-label font-semibold transition-colors duration-press ease-press hover:bg-surface-container-high active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">+ Ajouter un exercice</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>
